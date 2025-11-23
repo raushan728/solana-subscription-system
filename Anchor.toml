@@ -1,0 +1,21 @@
+[toolchain]
+package_manager = "yarn"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+solana_subscription_system = "6CCzb1XqQR1ARmjfXw4CBsJgYpi4J9eovFHuSQXe8TWt"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 \"tests/**/*.ts\""
+create-plan = "npx ts-node scripts/create_plan.ts"
+subscribe = "npx ts-node scripts/subscribe.ts"
