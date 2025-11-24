@@ -160,7 +160,7 @@ pub struct CancelSubscription<'info> {
     pub user: Signer<'info>,
 }
 
-
+        
 
 #[account]
 pub struct PlanAccount {
